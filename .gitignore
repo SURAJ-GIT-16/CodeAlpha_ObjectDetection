@@ -1,0 +1,22 @@
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# YOLO model weights
+*.pt
+
+# Generated output files
+output/
+
+# Input images and videos
+input/
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.log
