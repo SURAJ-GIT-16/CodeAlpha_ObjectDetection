@@ -84,7 +84,7 @@ CodeAlpha_ObjectDetection/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/SURAJ-GIT-16/CodeAlpha_ObjectDetection.git
 ```
 
 ### Step 2: Navigate to the Project Directory
@@ -194,20 +194,19 @@ output/webcam_tracking/
 
 ---
 
-
 ## 📸 Project Screenshots
 
 ### 1. Image Object Detection
 
-![Image Object Detection](01_image_detection.png)
+![Image Detection](01_image_detection.png)
 
 ### 2. Video Object Tracking
 
-![Video Object Tracking](02_video_tracking.png)
+![Video Tracking](02_video_tracking.png)
 
-### 3. Real-Time Webcam Object Tracking
+### 3. Real-Time Webcam Tracking
 
-![Webcam Object Tracking](03_webcam_tracking.png)
+![Webcam Tracking](03_webcam_tracking.png)
 
 ---
 
