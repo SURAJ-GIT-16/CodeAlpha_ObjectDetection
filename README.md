@@ -55,25 +55,17 @@ This project detects objects in images, tracks moving objects in videos, and per
 ## 📁 Project Structure
 
 ```text
+
 CodeAlpha_ObjectDetection/
 │
-├── input/
-│   ├── test.jpg
-│   └── test.mp4
-│
-├── output/
-│   ├── image_detection/
-│   ├── video_tracking/
-│   └── webcam_tracking/
-│
-├── screenshots/
-│   ├── 01_image_detection.png
-│   ├── 02_video_tracking.png
-│   └── 03_webcam_tracking.png
-│
+├── 01_image_detection.png
+├── 02_video_tracking.png
+├── 03_webcam_tracking.png
+├── .gitignore
 ├── main.py
 ├── requirements.txt
 └── README.md
+
 ```
 
 *Note: Output files are generated automatically when the application runs. Input files and screenshots should be added separately.*
@@ -202,19 +194,20 @@ output/webcam_tracking/
 
 ---
 
+
 ## 📸 Project Screenshots
 
 ### 1. Image Object Detection
 
-![YOLO Image Object Detection](screenshots/01_image_detection.png)
+![Image Object Detection](01_image_detection.png)
 
 ### 2. Video Object Tracking
 
-![YOLO Video Object Tracking](screenshots/02_video_tracking.png)
+![Video Object Tracking](02_video_tracking.png)
 
 ### 3. Real-Time Webcam Object Tracking
 
-![YOLO Real-Time Webcam Tracking](screenshots/03_webcam_tracking.png)
+![Webcam Object Tracking](03_webcam_tracking.png)
 
 ---
 
